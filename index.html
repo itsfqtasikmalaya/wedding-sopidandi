@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#dcecff">
+<meta name="description" content="Undangan pernikahan Sopi Anisa & Dandi Riswandi, 10 Desember 2026">
+<title>The Wedding of Sopi & Dandi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#244f80;--pale:#e8f2ff;--white:#fff;--shadow:0 12px 35px #315b8430}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#dcecff;color:var(--blue);font-family:"Cormorant Garamond",serif}
+.loading{position:fixed;inset:0;background:#e7f1ff;z-index:99;display:grid;place-items:center;transition:opacity .7s}.loading.hide{opacity:0;pointer-events:none}.loading span{font-family:"Great Vibes";font-size:3rem;animation:soft 1.8s infinite}
+main{width:100%;overflow:hidden}.slide{position:relative;width:min(100%,810px);aspect-ratio:810/1440;margin:0 auto;background-size:100% 100%;background-position:center;overflow:hidden;isolation:isolate}
+.slide:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#ffffff08,#ffffff05);z-index:-1}
+.action{border:1px solid #7899bd;background:rgba(248,252,255,.93);color:#254f7e;border-radius:99px;padding:.65em 1.25em;font:600 1rem "Cormorant Garamond",serif;letter-spacing:.04em;box-shadow:var(--shadow);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:.4em;transition:transform .25s,box-shadow .25s,background .25s}
+.action:hover{transform:translateY(-2px);box-shadow:0 12px 26px #244f8030;background:white}.action:focus-visible{outline:3px solid #2c73b6;outline-offset:3px}
+.cover-button{position:absolute;top:89%;left:50%;transform:translateX(-50%);white-space:nowrap}.cover-button:hover{transform:translateX(-50%) translateY(-2px)}
+.countdown{position:absolute;top:53.5%;left:20%;width:60%;display:flex;justify-content:center;gap:clamp(4px,1.4vw,12px);text-align:center;z-index:8;opacity:1;visibility:visible;transform:none}
+.countdown div{background:#f9fcffdf;border:1px solid #c8d8ec;border-radius:10px;min-width:0;flex:1;padding:.28em .1em;box-shadow:0 5px 16px #315b8420}
+.countdown strong{display:block;font-size:clamp(1rem,4vw,2rem);font-weight:700;line-height:1.1}.countdown small{font-size:clamp(.55rem,1.8vw,.9rem);letter-spacing:.08em}
+.calendar{position:absolute;top:59.2%;left:35%;transform:translateX(-50%);white-space:nowrap}
+.map-actions{position:absolute;top:80%;left:50%;transform:translateX(-50%);display:flex;gap:.45em;flex-wrap:wrap;justify-content:center;width:90%}
+.gallery-showcase{position:absolute;top:20%;left:12%;width:76%;height:61%;display:flex;align-items:center;justify-content:center}
+.gallery-showcase>img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border:7px solid #fff;border-radius:5px;box-shadow:0 10px 30px #315b8430;cursor:zoom-in;transition:opacity .45s,transform .45s}
+.gallery-showcase>img.changing{opacity:.25;transform:scale(.985)}
+.gallery-arrow{position:absolute;z-index:3;top:48%;border:1px solid #b9cce3;background:#ffffffde;color:#244f80;border-radius:50%;width:42px;height:42px;font-size:1.7rem;box-shadow:var(--shadow);cursor:pointer}
+.gallery-arrow.left{left:-5%}.gallery-arrow.right{right:-5%}
+.gallery-caption{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 2%;font-size:1rem}
+.location-pulse{position:absolute;top:59.2%;left:66%;transform:translateX(-50%);display:flex;align-items:center;gap:.4em;padding:.34em .65em;border-radius:99px;background:#ffffffed;color:#285584;border:1px solid #b9cfe7;text-decoration:none;font-size:clamp(.7rem,1.9vw,.95rem);box-shadow:0 5px 18px #315b8425;white-space:nowrap;animation:locationBob 3s ease-in-out infinite}
+.location-pulse .pin{font-size:1.3em}.location-pulse i{position:absolute;inset:-5px;border:1px solid #7ba9d4;border-radius:99px;animation:locPulse 2.2s infinite;pointer-events:none}
+@keyframes locationBob{0%,100%{translate:0 0}50%{translate:0 -3px}}\n@keyframes locPulse{0%{transform:scale(.94);opacity:.75}100%{transform:scale(1.18);opacity:0}}
+.rsvp-form{position:absolute;top:53.5%;left:18%;width:64%;display:grid;gap:.38em}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea,.gift input{width:100%;border:1px solid #b6cce5;border-radius:10px;background:#ffffffed;color:#244f80;padding:.65em .8em;font:1rem "Cormorant Garamond",serif;outline-color:#6996c4}
+.rsvp-form textarea{resize:vertical;min-height:58px}.rsvp-form .action{justify-self:center}
+.gift-box{position:absolute;top:58.5%;left:18%;width:64%;display:grid;gap:.35em;text-align:center}
+.gift-box label{font-size:1.05rem}.gift-box .action{justify-self:center}
+.gift-note{position:absolute;top:79.5%;left:17%;width:66%;text-align:center;font-size:clamp(.72rem,2.1vw,1rem)}
+.music{position:fixed;right:16px;bottom:18px;z-index:20;width:48px;height:48px;border-radius:50%;border:1px solid #b3cce7;background:#f5faffed;color:#244f80;box-shadow:var(--shadow);font-size:1.2rem;cursor:pointer}
+.top{position:fixed;right:16px;bottom:76px;z-index:20;border:0;background:#f5faffed;color:#244f80;border-radius:50%;width:42px;height:42px;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}.top.show{opacity:1;pointer-events:auto}
+.lightbox{position:fixed;inset:0;background:#102c4ee8;z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:90vw;max-height:82vh;object-fit:contain;border:7px solid white;border-radius:4px}.lightbox button{position:absolute;border:0;background:#fff;color:#244f80;border-radius:50%;width:44px;height:44px;font-size:1.5rem;cursor:pointer}.close{top:18px;right:18px}.prev{left:15px}.next{right:15px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}.reveal.visible{opacity:1;transform:none}
+footer{width:min(100%,810px);margin:auto;text-align:center;padding:20px;background:#e4efff;font-size:1rem;letter-spacing:.08em}
+@media(min-width:811px){.slide{box-shadow:0 20px 70px #23476b20;margin:24px auto}.action{font-size:1.1rem}}
+@media(max-width:520px){
+.action{font-size:.78rem;padding:.48em .65em}
+.countdown{top:53.8%;left:17%;width:66%;gap:4px;opacity:1;visibility:visible;z-index:8}.countdown div{border-radius:8px;padding:.25em .08em}.countdown strong{font-size:clamp(.9rem,4vw,1.2rem)}.countdown small{font-size:.5rem}
+.calendar{top:59.8%;left:34%}.location-pulse{top:59.8%;left:67%;gap:.25em;padding:.3em .5em;font-size:.7rem}
+.rsvp-form{top:53.7%;left:16%;width:68%;gap:.3em}.rsvp-form input,.rsvp-form select,.rsvp-form textarea,.gift input{padding:.4em .5em;font-size:.82rem}.rsvp-form textarea{min-height:40px}
+.gift-box{top:58.5%;left:15%;width:70%;gap:.27em}.gift-box label{font-size:.82rem}.gift-box .action{font-size:.75rem}.gift-note{top:80%;font-size:.66rem}
+.gallery-arrow{width:34px;height:34px}.gallery-caption{font-size:.8rem}.cover-button{top:88.5%}
+}
+ 
+/* Smooth reveal: the original PDF artwork remains locked in its exact composition */
+.slide.reveal{opacity:0;transform:translateY(10px);transition:opacity 1s ease,transform 1.05s cubic-bezier(.2,.65,.25,1)}
+.slide.reveal.visible{opacity:1;transform:translateY(0)}
+.slide.visible .countdown,.slide.visible .calendar,.slide.visible .location-pulse,.slide.visible .rsvp-form,.slide.visible .gift-box{animation:softEntry .85s both;animation-delay:.12s}
+.slide.visible .location-pulse{animation:locationBob 3s ease-in-out infinite,softEntryCentered .8s both}
+.slide.visible .calendar{animation:softEntryCentered .8s both}
+@keyframes softEntryCentered{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+.gallery-showcase{animation:softEntry 1s both;animation-delay:.2s}
+@keyframes softEntry{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+\n@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+ 
+/* Cover: animated couple image overlays the photo printed in the artwork only */
+#cover{position:relative}
+.cover-couple-gif{position:absolute;left:27.5%;top:52.7%;width:45.8%;height:28.6%;object-fit:cover;object-position:center 42%;z-index:2;border:clamp(3px,.55vw,6px) solid #f8fbff;border-radius:48% 48% 4% 4% / 27% 27% 4% 4%;box-shadow:0 5px 16px #244b7530;display:block;pointer-events:none}
+#cover .cover-button{z-index:4}
+/* Gift details stay inside the open lower panel and never cover the printed gift note */
+#gift .gift-box{top:58.4%;left:16%;width:68%;grid-template-columns:1fr 1fr;gap:.38em .55em;align-items:end;z-index:3}
+#gift .gift-box label{display:block;font-size:clamp(.7rem,1.45vw,.92rem);line-height:1.2;text-align:left}
+#gift .gift-box label:first-child{grid-column:1/-1}
+#gift .gift-box input{margin-top:.18em;padding:.38em .58em;font-size:clamp(.76rem,1.65vw,1rem);min-height:2.1em;box-sizing:border-box}
+#gift .gift-box .action{font-size:clamp(.68rem,1.45vw,.88rem);padding:.48em .65em;white-space:normal;line-height:1.15;min-height:2.5em;width:100%;justify-self:stretch}
+
+@media(max-width:520px){
+.cover-couple-gif{left:27%;top:52.8%;width:47%;height:28.4%;border-width:3px}
+#gift .gift-box{top:58.2%;left:13%;width:74%;gap:.28em .4em}
+#gift .gift-box label{font-size:.68rem}
+#gift .gift-box input{font-size:.72rem;padding:.32em .42em;min-height:1.9em}
+#gift .gift-box .action{font-size:.66rem;padding:.4em .45em;min-height:2.3em}
+}
+ 
+/* Portrait GIFs: exact portrait slots, clipped to the existing arch windows */
+#couple .solo-gif{position:absolute;top:24.2%;width:33.2%;height:23.4%;object-fit:cover;object-position:center 38%;border-radius:49% 49% 0 0 / 25% 25% 0 0;z-index:2;pointer-events:none;display:block}
+#couple .bride-gif{left:10.1%}
+#couple .groom-gif{left:54.1%}
+/* RSVP content fills the intentional blank space below the envelope */
+#rsvp .rsvp-form{top:49.4%;left:13%;width:74%;gap:.38em;z-index:3}
+#rsvp .rsvp-fields{display:grid;grid-template-columns:1fr 1.35fr;gap:.38em}
+#rsvp .rsvp-fields input,#rsvp .rsvp-fields select{min-height:2.8em;font-size:clamp(.83rem,1.6vw,1.08rem);padding:.55em .7em}
+#rsvp .rsvp-fields #guestCount{grid-column:1/-1;width:100%;min-height:2.65em}
+#rsvp .wish-label{font-size:clamp(.78rem,1.6vw,1rem);color:#345f91;font-weight:600;text-align:left;margin-top:.1em}
+#rsvp #wish{min-height:5.2em;max-height:7em;resize:none;line-height:1.35;font-size:clamp(.85rem,1.65vw,1.05rem);padding:.65em .8em}
+#rsvp .wish-preview{display:grid;gap:.15em;text-align:left;background:#ffffffd9;border:1px solid #c7d9ec;border-radius:10px;padding:.4em .65em;color:#4d6d92;font-size:clamp(.7rem,1.35vw,.9rem);min-height:2.4em}
+#rsvp .wish-preview-title{font-size:.78em;letter-spacing:.08em;text-transform:uppercase;color:#7898bd}
+#rsvp .rsvp-form .action{margin:.12em auto 0;font-size:clamp(.78rem,1.5vw,1rem);padding:.5em 1em}
+/* Gift account card is designed as a small keepsake card, not a form floating over the text */
+#gift .gift-card{position:absolute;top:57.2%;left:17%;width:66%;box-sizing:border-box;padding:1.05em 1.15em .85em;border:1px solid #b9cde5;border-radius:17px;background:linear-gradient(145deg,#ffffffed,#eef6ffed);box-shadow:0 9px 24px #315b8425;z-index:3;color:#2a5687}
+#gift .gift-card-top{display:flex;align-items:center;gap:.65em;padding-bottom:.6em;border-bottom:1px solid #d7e4f1}
+#gift .gift-bank-mark{width:2.2em;height:2.2em;border-radius:50%;display:grid;place-items:center;background:#2d70b3;color:white;font-family:serif;font-weight:700;font-size:1.2em;box-shadow:0 3px 9px #2d70b333}
+#gift .gift-card-top div{display:grid;text-align:left;flex:1}
+#gift .gift-card-top strong{font-size:1.15em;letter-spacing:.03em}
+#gift .gift-card-top small{font-size:.62em;letter-spacing:.14em;color:#7895b6}
+#gift .gift-card-chip{font-size:1.25em;color:#8aa9cb}
+#gift .gift-recipient-label,#gift .gift-account-label{margin-top:.55em;font-size:.7em;letter-spacing:.11em;text-transform:uppercase;color:#819bb9;text-align:left}
+#gift .gift-recipient{font-family:"Cormorant Garamond",serif;font-size:1.22em;font-weight:600;text-align:left;margin-top:.08em}
+#gift .gift-account-row{display:flex;align-items:center;justify-content:space-between;gap:.55em;margin-top:.25em;padding:.5em .6em;background:#f4f9ff;border:1px dashed #b8cde4;border-radius:10px}
+#gift .gift-account-row strong{font-size:clamp(.9rem,2vw,1.25rem);letter-spacing:.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+#gift .copy-account{border:1px solid #9db8d7;background:#fff;border-radius:99px;color:#315f91;padding:.42em .7em;font:600 .82em inherit;cursor:pointer;white-space:nowrap}
+#gift .copy-account:hover{background:#eaf4ff}
+#gift .gift-confirm{margin-top:.75em;width:100%;font-size:clamp(.75rem,1.5vw,.95rem);padding:.55em .8em}
+#thanks .studio-watermark{position:absolute;right:7%;bottom:5.1%;z-index:3;font-size:clamp(.45rem,1vw,.68rem);letter-spacing:.13em;color:#547ba8;opacity:.78;background:#f4f9ffad;border:1px solid #d2e1f0;border-radius:99px;padding:.45em .7em}
+#thanks .studio-watermark strong{font-weight:700;letter-spacing:.04em;color:#315e91}
+/* Fit the new controls on narrow phones while preserving all slide artwork */
+@media(max-width:520px){
+#couple .solo-gif{top:24.4%;width:33%;height:23.2%}
+#couple .bride-gif{left:9.9%}#couple .groom-gif{left:53.9%}
+#rsvp .rsvp-form{top:48.8%;left:9%;width:82%;gap:.27em}
+#rsvp .rsvp-fields{grid-template-columns:1fr;gap:.25em}
+#rsvp .rsvp-fields #guestCount{grid-column:auto}
+#rsvp .rsvp-fields input,#rsvp .rsvp-fields select{min-height:2.35em;padding:.4em .55em;font-size:.78rem}
+#rsvp #wish{min-height:4.2em;font-size:.78rem;padding:.45em .6em}
+#rsvp .wish-preview{font-size:.65rem;padding:.3em .5em}
+#rsvp .rsvp-form .action{font-size:.75rem;padding:.42em .8em}
+#gift .gift-card{top:57.2%;left:12%;width:76%;padding:.75em .8em .65em;border-radius:14px}
+#gift .gift-card-top{padding-bottom:.4em;gap:.45em}
+#gift .gift-bank-mark{width:1.8em;height:1.8em}
+#gift .gift-card-top strong{font-size:1em}
+#gift .gift-recipient-label,#gift .gift-account-label{margin-top:.38em;font-size:.62em}
+#gift .gift-recipient{font-size:1.08em}
+#gift .gift-account-row{padding:.38em .45em}
+#gift .gift-account-row strong{font-size:.85rem}
+#gift .copy-account{font-size:.72em;padding:.35em .55em}
+#gift .gift-confirm{margin-top:.5em;font-size:.72rem;padding:.45em .6em}
+#thanks .studio-watermark{right:5%;bottom:4.6%;font-size:.44rem;padding:.35em .55em}
+}
+
+</style>
+</head>
+<body>
+<div class="loading" id="loading"><span>Sopi & Dandi</span></div>
+<main>
+<section class="slide" id="cover" aria-label="Cover undangan" style="background-image:url('assets/slide-1.png')">
+<img class="cover-couple-gif" src="assets/cover-couple.gif" alt="Foto animasi Sopi dan Dandi" fetchpriority="high">
+<button class="action cover-button" onclick="openInvitation()">♡ Buka Undangan ♡</button>
+</section>
+<section class="slide" id="greeting" style="background-image:url('assets/slide-2.png')" aria-label="Salam dan ayat">
+</section>
+<section class="slide" id="couple" style="background-image:url('assets/slide-3.png')" aria-label="Profil mempelai">
+<img class="solo-gif bride-gif" src="assets/bride-solo.gif" alt="Animasi foto mempelai wanita Sopi" loading="lazy">
+<img class="solo-gif groom-gif" src="assets/groom-solo.gif" alt="Animasi foto mempelai pria Dandi" loading="lazy">
+</section>
+<section class="slide" id="story" style="background-image:url('assets/slide-4.png')" aria-label="Kisah cinta"></section>
+<section class="slide" id="date" style="background-image:url('assets/slide-5.png')" aria-label="Tanggal dan lokasi">
+<div class="countdown" aria-live="polite" role="timer" aria-label="Hitung mundur menuju akad nikah">
+<div><strong id="days">--</strong><small>HARI</small></div><div><strong id="hours">--</strong><small>JAM</small></div><div><strong id="minutes">--</strong><small>MENIT</small></div><div><strong id="seconds">--</strong><small>DETIK</small></div>
+</div>
+<a class="action calendar" href="#" onclick="addCalendar(event)">＋ Add to Calendar</a>
+<a class="location-pulse" target="_blank" rel="noopener" href="https://www.google.com/maps?q=-7.290999412536621,108.17010498046875&z=17&hl=en" aria-label="Buka titik lokasi pernikahan di Google Maps"><span class="pin">⌖</span><span>Temukan Lokasi</span><i></i></a>
+
+</section>
+<section class="slide" id="gallery" style="background-image:url('assets/slide-6.png')" aria-label="Galeri foto">
+<div class="gallery-showcase" id="galleryShowcase">
+<button class="gallery-arrow left" onclick="movePhoto(-1)" aria-label="Foto sebelumnya">‹</button>
+<img id="galleryMain" src="assets/gallery-1.jpg" alt="Foto kenangan Sopi dan Dandi" loading="lazy">
+<button class="gallery-arrow right" onclick="movePhoto(1)" aria-label="Foto berikutnya">›</button>
+<div class="gallery-caption"><span id="galleryIndex">01 / 06</span><button class="action" onclick="showPhoto()">Lihat Foto ↗</button></div>
+</div></section>
+<section class="slide" id="rsvp" style="background-image:url('assets/slide-7.png')" aria-label="Konfirmasi kehadiran">
+<form class="rsvp-form" onsubmit="sendRSVP(event)">
+<div class="rsvp-fields">
+<input id="guest" placeholder="Nama tamu" autocomplete="name" required>
+<select id="attendance" required><option value="">Konfirmasi kehadiran</option><option>InsyaAllah hadir</option><option>Mohon maaf belum bisa hadir</option></select>
+<select id="guestCount" aria-label="Jumlah tamu"><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option></select>
+</div>
+<label class="wish-label" for="wish">Ucapan & doa untuk Sopi dan Dandi</label>
+<textarea id="wish" placeholder="Tuliskan ucapan atau doa terbaik di sini…" rows="3"></textarea>
+<div class="wish-preview" aria-live="polite"><span class="wish-preview-title">Pratinjau ucapan</span><span id="wishPreview">Ucapan dan doa yang kamu tulis akan tampil di sini.</span></div>
+<button class="action" type="submit">Kirim Konfirmasi ♡</button>
+</form></section>
+<section class="slide" id="gift" style="background-image:url('assets/slide-8.png')" aria-label="Wedding gift">
+<div class="gift-card">
+<div class="gift-card-top"><span class="gift-bank-mark">S</span><div><strong>SeaBank</strong><small>WEDDING GIFT · S & D</small></div><span class="gift-card-chip">♡</span></div>
+<div class="gift-recipient-label">Nama penerima</div><div class="gift-recipient" id="recipient">Sopi</div>
+<div class="gift-account-label">Nomor rekening</div>
+<div class="gift-account-row"><strong id="account">901053382804</strong><button type="button" class="copy-account" onclick="copyAccount()" aria-label="Salin nomor rekening">Salin <span>⧉</span></button></div>
+<button class="action gift-confirm" onclick="confirmGift()">Konfirmasi melalui WhatsApp ♡</button>
+</div>
+
+</section>
+<section class="slide" id="thanks" style="background-image:url('assets/slide-9.png')" aria-label="Ucapan terima kasih">
+<div class="studio-watermark">INVITATION BY <strong>its.fq studio</strong></div>
+</section>
+</main>
+<footer>Invitation by its.fq</footer>
+<button class="music" id="musicBtn" aria-label="Putar musik" title="Putar / jeda musik">♫</button>
+<button class="top" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Kembali ke atas">↑</button>
+<audio id="bgMusic" loop preload="auto"><source src="assets/bermuara.mp3" type="audio/mpeg"></audio>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto"><button class="close" onclick="closeLightbox()" aria-label="Tutup">×</button><button class="prev" onclick="movePhoto(-1)" aria-label="Foto sebelumnya">‹</button><img id="lightboxImage" alt="Foto kenangan pasangan"><button class="next" onclick="movePhoto(1)" aria-label="Foto berikutnya">›</button></div>
+<script>
+/* EDIT DATA WEBSITE DI BAGIAN INI */
+const WEDDING={date:"2026-12-10T08:00:00+07:00",whatsapp:"6285794014192",calendarTitle:"Akad Nikah Sopi & Dandi",calendarLocation:"KUA Bungursari, Kota Tasikmalaya",giftBank:"SeaBank",giftAccount:"901053382804"};
+/* Gallery: simpan foto dalam assets/gallery-1.jpg ... gallery-6.jpg */
+const galleryFiles=["gallery-1.jpg","gallery-2.jpg","gallery-3.jpg","gallery-4.jpg","gallery-5.jpg","gallery-6.jpg"];
+let currentPhoto=0, galleryTimer;
+function setGalleryPhoto(index){currentPhoto=(index+galleryFiles.length)%galleryFiles.length;const im=document.getElementById("galleryMain");im.classList.add("changing");setTimeout(()=>{im.src="assets/"+galleryFiles[currentPhoto];im.alt="Foto kenangan Sopi dan Dandi "+(currentPhoto+1);im.classList.remove("changing");document.getElementById("galleryIndex").textContent=String(currentPhoto+1).padStart(2,"0")+" / 06";},220)}
+function startGallery(){clearInterval(galleryTimer);galleryTimer=setInterval(()=>setGalleryPhoto(currentPhoto+1),4500)}
+document.getElementById("galleryMain").addEventListener("click",showPhoto);
+function openInvitation(){
+  // Mulai audio langsung di dalam event klik agar tidak kehilangan izin user gesture.
+  playMusic();
+  document.getElementById("greeting").scrollIntoView({behavior:"smooth"});
+}
+function playMusic(){const a=document.getElementById("bgMusic");a.play().then(()=>document.getElementById("musicBtn").textContent="Ⅱ").catch(()=>{document.getElementById("musicBtn").textContent="♫"})}
+document.getElementById("musicBtn").onclick=()=>{const a=document.getElementById("bgMusic");if(a.paused)playMusic();else{a.pause();document.getElementById("musicBtn").textContent="♫"}};
+function updateCountdown(){let diff=Math.max(0,new Date(WEDDING.date)-Date.now());let d=Math.floor(diff/86400000);diff%=86400000;let h=Math.floor(diff/3600000);diff%=3600000;let m=Math.floor(diff/60000);let s=Math.floor(diff%60000/1000);["days","hours","minutes","seconds"].forEach((id,i)=>document.getElementById(id).textContent=[d,h,m,s][i].toString().padStart(2,"0"))}
+updateCountdown();setInterval(updateCountdown,1000);startGallery();
+function addCalendar(e){e.preventDefault();const start="20261210T010000Z",end="20261210T040000Z";const text=["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT","DTSTART:"+start,"DTEND:"+end,"SUMMARY:"+WEDDING.calendarTitle,"LOCATION:"+WEDDING.calendarLocation,"DESCRIPTION:Hari bahagia Sopi & Dandi","END:VEVENT","END:VCALENDAR"].join("\r\n");const blob=new Blob([text],{type:"text/calendar"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="Sopi-Dandi-Wedding.ics";a.click();URL.revokeObjectURL(url)}
+function wa(text){if(!/^628\d{8,}$/.test(WEDDING.whatsapp)){alert("Silakan edit nomor WhatsApp pasangan di bagian WEDDING pada file script.js / index.html (format 628...)");return}window.open("https://wa.me/"+WEDDING.whatsapp+"?text="+encodeURIComponent(text),"_blank","noopener")}
+document.getElementById("wish").addEventListener("input",e=>{document.getElementById("wishPreview").textContent=e.target.value.trim()||"Ucapan dan doa yang kamu tulis akan tampil di sini.";});
+function sendRSVP(e){e.preventDefault();const g=document.getElementById("guest"),att=document.getElementById("attendance"),cnt=document.getElementById("guestCount"),msg=document.getElementById("wish");const note=msg.value.trim()||"Mohon doa terbaik";document.getElementById("wishPreview").textContent=note;wa("Assalamu’alaikum, saya ingin konfirmasi undangan Sopi & Dandi.\\nNama: "+g.value+"\\nKehadiran: "+att.value+"\\nJumlah: "+cnt.value+" orang\\nUcapan/Doa: "+note)}
+function copyAccount(){const value=WEDDING.giftAccount;navigator.clipboard?.writeText(value).then(()=>alert("Nomor rekening SeaBank berhasil disalin.")).catch(()=>prompt("Salin nomor rekening SeaBank:",value))}
+function confirmGift(){wa("Assalamu’alaikum, saya telah mengirim tanda kasih untuk Sopi & Dandi.\\nNama penerima: Sopi\\nBank: SeaBank\\nNomor rekening: "+WEDDING.giftAccount)}
+function showPhoto(){document.getElementById("lightboxImage").src="assets/"+galleryFiles[currentPhoto];document.getElementById("lightbox").classList.add("open");clearInterval(galleryTimer)}
+function closeLightbox(){document.getElementById("lightbox").classList.remove("open");startGallery()}
+function movePhoto(n){setGalleryPhoto(currentPhoto+n);if(document.getElementById("lightbox").classList.contains("open")){setTimeout(()=>document.getElementById("lightboxImage").src="assets/"+galleryFiles[currentPhoto],250)}}
+let touchX=0;document.getElementById("lightbox").addEventListener("touchstart",e=>touchX=e.changedTouches[0].screenX,{passive:true});document.getElementById("lightbox").addEventListener("touchend",e=>{let dx=e.changedTouches[0].screenX-touchX;if(Math.abs(dx)>45)movePhoto(dx<0?1:-1)},{passive:true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLightbox();if(e.key==="ArrowRight")movePhoto(1);if(e.key==="ArrowLeft")movePhoto(-1)});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll(".slide").forEach(el=>{el.classList.add("reveal");observer.observe(el)});
+window.addEventListener("load",()=>setTimeout(()=>document.getElementById("loading").classList.add("hide"),400));
+window.addEventListener("scroll",()=>document.getElementById("topBtn").classList.toggle("show",scrollY>600),{passive:true});
+</script>
+</body></html>
